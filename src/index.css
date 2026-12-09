@@ -1,0 +1,30 @@
+
+:root {
+  font-family: Arial, sans-serif;
+  color: #25243a;
+  background: #f4f5fb;
+  font-synthesis: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  display: block;
+  background: #f4f5fb;
+  color: #25243a;
+}
+
+button, input, select {
+  font-family: inherit;
+}
